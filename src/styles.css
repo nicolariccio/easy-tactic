@@ -8,7 +8,7 @@
   font-family: system-ui, sans-serif;
 }
 body { margin: 0; background: var(--bg); color: var(--text); }
-main { max-width: 480px; margin: 0 auto; padding: 8px 8px 24px; }
+main, body footer { max-width: 480px; margin: 0 auto; padding: 8px 8px 0; }
 h1 { font-size: 1.15rem; margin: 0; }
 h2 { font-size: 0.8rem; margin: 12px 0 4px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
 p { margin: 8px 0; }
@@ -46,6 +46,7 @@ input[type="search"] {
 .toolbar > div { display: flex; gap: 4px; }
 .toolbar > button { flex: 1; font-size: 0.85rem; }
 button {
+  touch-action: manipulation;
   min-height: 44px;
   border-radius: 8px;
   border: 1px solid #3a4756;
@@ -82,4 +83,8 @@ button[aria-pressed="true"] { border-color: var(--text); border-width: 2px; }
 .legend ul { list-style: none; padding: 0; margin: 8px 0; }
 .legend li { display: flex; gap: 8px; align-items: center; margin: 4px 0; }
 .legend svg { width: 18px; height: 18px; flex: none; }
-footer { color: var(--muted); font-size: 0.8rem; margin-top: 12px; }
+body footer { color: var(--muted); font-size: 0.8rem; padding-bottom: 24px; }
+footer img { display: block; max-width: 140px; }
+:focus-visible { outline: 3px solid #ffe066; outline-offset: 2px; }
+h1:focus { outline: none; }
+.legend summary { min-height: 44px; display: flex; align-items: center; }

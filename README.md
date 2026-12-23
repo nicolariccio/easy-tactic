@@ -4,7 +4,7 @@ App che spiega le tattiche di partite di calcio realmente giocate.
 
 Dati: **StatsBomb Open Data**. Leggi [DATA_LICENSE_NOTES.md](DATA_LICENSE_NOTES.md) prima di usarli.
 
-## Stato: fase 4 (spiegazioni e revisione)
+## Stato: fase 5 (rifinitura)
 
 ```bash
 npm install
@@ -14,6 +14,8 @@ npm run dev          # richiede data:facts
 npm test             # richiede data:fetch
 npm run build
 npm run typecheck
+npm run e2e          # build + percorso principale, accessibilità e uso offline
+npm run preview      # la versione pubblicata, installabile e usabile offline
 ```
 
 ## Scelte nel calcolo dei fatti
@@ -37,6 +39,9 @@ npm run typecheck
 - Senza testi generati, l'app mostra le frasi composte da `scripts/lib/analysis.ts`.
 
 ## Testi
+
+Le bozze in `data/texts/` sono state scritte in una sessione di Claude Code dai soli fatti, senza chiamare l'API.
+Hanno `reviewed: false`: in `dist/` non compaiono finché una persona non le approva.
 
 ```bash
 cp .env.example .env                 # ANTHROPIC_API_KEY e ANTHROPIC_MODEL

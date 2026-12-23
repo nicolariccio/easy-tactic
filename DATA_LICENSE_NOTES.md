@@ -44,6 +44,11 @@ La clausola 1.2.1 vieta di fornire i dati a terzi: anche questo punto va chiesto
 
 "Non usare loghi ufficiali" (specifica) riguarda squadre e competizioni. Il logo StatsBomb è invece richiesto dalla licenza e andrà mostrato nella schermata di attribuzione (fase 5).
 
+## Attribuzione nell'app
+
+La fonte è scritta in fondo a ogni schermata. **Manca il logo**: scaricalo dal Media Pack e salvalo come
+`public/statsbomb-logo.png`; compare da solo alla build successiva. Non pubblicare senza.
+
 ## Coordinate
 
 Campo 120 x 80, origine in alto a sinistra, y verso il basso (documento "Open Data Events", appendice 2).

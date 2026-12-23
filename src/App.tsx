@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Attribution } from "./components/Attribution";
 import { Toolbar } from "./components/Toolbar";
 import { loadMatch, useLoad } from "./data";
 import { useRoute, type Route } from "./router";
@@ -32,7 +33,7 @@ function MatchScreens({ route }: { route: Exclude<Route, { screen: "matches" }> 
   }
   return (
     <>
-      <Screen match={match.data} route={route} level={level} />
+      <Screen key={JSON.stringify(route)} match={match.data} route={route} level={level} />
       {"teamId" in route && <Toolbar match={match.data} route={route} level={level} onLevel={setLevel} />}
     </>
   );
@@ -41,9 +42,9 @@ function MatchScreens({ route }: { route: Exclude<Route, { screen: "matches" }> 
 export function App() {
   const route = useRoute();
   return (
-    <main>
-      {route.screen === "matches" ? <MatchList /> : <MatchScreens route={route} />}
-      <footer>Dati: StatsBomb Open Data</footer>
-    </main>
+    <>
+      <main>{route.screen === "matches" ? <MatchList /> : <MatchScreens route={route} />}</main>
+      <Attribution />
+    </>
   );
 }

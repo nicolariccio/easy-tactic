@@ -1,6 +1,19 @@
+import { useEffect, useRef } from "react";
 import { href, type Route } from "../router";
 
+let firstScreen = true;
+
 export function Header({ back, title, detail }: { back?: Route; title: string; detail?: string }) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    document.title = title === "Lavagna" ? title : `${title} · Lavagna`;
+  }, [title]);
+  // Not on the first screen: there the page is read from the top anyway.
+  useEffect(() => {
+    if (!firstScreen) heading.current?.focus();
+    firstScreen = false;
+  }, []);
+
   return (
     <header>
       {back && (
@@ -9,7 +22,9 @@ export function Header({ back, title, detail }: { back?: Route; title: string; d
         </a>
       )}
       <div>
-        <h1>{title}</h1>
+        <h1 ref={heading} tabIndex={-1}>
+          {title}
+        </h1>
         {detail && <p>{detail}</p>}
       </div>
     </header>
