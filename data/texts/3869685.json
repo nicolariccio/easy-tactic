@@ -1,0 +1,1148 @@
+{
+  "matchId": 3869685,
+  "blocks": [
+    {
+      "id": "plan:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Parte con il 4-3-3, con Messi a destra e Di María a sinistra.",
+          "kind": "fact",
+          "factIds": [
+            "starting-lineup-1"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "Più avanti passa al 3-5-2, con un difensore centrale in più.",
+          "kind": "fact",
+          "factIds": [
+            "tactical-shift-6"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "Nel primo tempo tira 6 volte e segna 2 gol.",
+          "kind": "fact",
+          "factIds": [
+            "shot-summary-779-p1"
+          ],
+          "section": "possession"
+        },
+        {
+          "text": "Senza palla la recupera 58 volte in tutta la partita.",
+          "kind": "fact",
+          "factIds": [
+            "recovery-zones-779-p0"
+          ],
+          "section": "defence"
+        },
+        {
+          "text": "Avanza soprattutto a sinistra, dove arrivano 18 passaggi su 46.",
+          "kind": "fact",
+          "factIds": [
+            "progressive-passes-779-p0"
+          ],
+          "section": "zones"
+        },
+        {
+          "text": "Il problema è difendere il vantaggio: nel secondo tempo subisce 2 gol.",
+          "kind": "interpretation",
+          "factIds": [
+            "shot-summary-771-p2"
+          ],
+          "section": "weakness"
+        }
+      ]
+    },
+    {
+      "id": "plan:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "4-3-3 iniziale: Enzo Fernandez davanti alla difesa, De Paul e MacAllister mezzali.",
+          "kind": "fact",
+          "factIds": [
+            "starting-lineup-1"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "Al 116' è 3-5-2: Pezzella centrale, Montiel e Tagliafico esterni.",
+          "kind": "fact",
+          "factIds": [
+            "tactical-shift-6"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "In tutta la partita 20 tiri, 3 gol, xG 2,76.",
+          "kind": "fact",
+          "factIds": [
+            "shot-summary-779-p0"
+          ],
+          "section": "possession"
+        },
+        {
+          "text": "Primo tempo: 6 tiri, 2 gol, xG 1,29. Secondo tempo: 6 tiri, 0 gol, xG 0,33.",
+          "kind": "fact",
+          "factIds": [
+            "shot-summary-779-p1",
+            "shot-summary-779-p2"
+          ],
+          "section": "possession"
+        },
+        {
+          "text": "Nel primo tempo 17 recuperi, di cui 6 nel terzo offensivo.",
+          "kind": "fact",
+          "factIds": [
+            "recovery-zones-779-p1"
+          ],
+          "section": "defence"
+        },
+        {
+          "text": "Nel secondo tempo 25 recuperi, di cui solo 3 nel terzo offensivo.",
+          "kind": "fact",
+          "factIds": [
+            "recovery-zones-779-p2"
+          ],
+          "section": "defence"
+        },
+        {
+          "text": "Passaggi progressivi: 18 a sinistra, 15 al centro, 13 a destra.",
+          "kind": "fact",
+          "factIds": [
+            "progressive-passes-779-p0"
+          ],
+          "section": "zones"
+        },
+        {
+          "text": "Nel secondo tempo il recupero alto cala, e con 2 gol subiti la partita si riapre.",
+          "kind": "interpretation",
+          "factIds": [
+            "recovery-zones-779-p1",
+            "recovery-zones-779-p2",
+            "shot-summary-771-p2"
+          ],
+          "section": "weakness"
+        }
+      ]
+    },
+    {
+      "id": "plan:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Parte con il 4-2-3-1, con Giroud centravanti e Mbappé a sinistra.",
+          "kind": "fact",
+          "factIds": [
+            "starting-lineup-2"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "Nel secondo tempo passa al 4-4-2, con Mbappé in attacco.",
+          "kind": "fact",
+          "factIds": [
+            "tactical-shift-3"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "Nel primo tempo non tira mai.",
+          "kind": "fact",
+          "factIds": [
+            "shot-summary-771-p1"
+          ],
+          "section": "possession"
+        },
+        {
+          "text": "Senza palla la recupera 60 volte in tutta la partita.",
+          "kind": "fact",
+          "factIds": [
+            "recovery-zones-771-p0"
+          ],
+          "section": "defence"
+        },
+        {
+          "text": "Avanza soprattutto a sinistra, con 12 passaggi su 23.",
+          "kind": "fact",
+          "factIds": [
+            "progressive-passes-771-p0"
+          ],
+          "section": "zones"
+        },
+        {
+          "text": "Il punto debole è la partenza: fatica a creare pericoli e va sotto 2-0.",
+          "kind": "interpretation",
+          "factIds": [
+            "shot-summary-771-p1",
+            "goal-2"
+          ],
+          "section": "weakness"
+        }
+      ]
+    },
+    {
+      "id": "plan:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "4-2-3-1 iniziale: Tchouaméni e Rabiot in mediana, Griezmann trequartista.",
+          "kind": "fact",
+          "factIds": [
+            "starting-lineup-2"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "Al 73' è 4-4-2: Coman a destra, Thuram e Mbappé punte.",
+          "kind": "fact",
+          "factIds": [
+            "tactical-shift-3"
+          ],
+          "section": "formation"
+        },
+        {
+          "text": "In tutta la partita 10 tiri, 3 gol, xG 2,27.",
+          "kind": "fact",
+          "factIds": [
+            "shot-summary-771-p0"
+          ],
+          "section": "possession"
+        },
+        {
+          "text": "Primo tempo: 0 tiri. Secondo tempo: 6 tiri, 2 gol, xG 1,16.",
+          "kind": "fact",
+          "factIds": [
+            "shot-summary-771-p1",
+            "shot-summary-771-p2"
+          ],
+          "section": "possession"
+        },
+        {
+          "text": "Recuperi: 19 nel terzo difensivo, 28 in quello centrale, 13 in quello offensivo.",
+          "kind": "fact",
+          "factIds": [
+            "recovery-zones-771-p0"
+          ],
+          "section": "defence"
+        },
+        {
+          "text": "Passaggi progressivi: 4 nel primo tempo, 12 nel secondo.",
+          "kind": "fact",
+          "factIds": [
+            "progressive-passes-771-p1",
+            "progressive-passes-771-p2"
+          ],
+          "section": "zones"
+        },
+        {
+          "text": "Nel secondo tempo 8 dei 12 arrivano a sinistra.",
+          "kind": "fact",
+          "factIds": [
+            "progressive-passes-771-p2"
+          ],
+          "section": "zones"
+        },
+        {
+          "text": "La difficoltà è nella costruzione iniziale: con 4 passaggi progressivi non arriva al tiro.",
+          "kind": "interpretation",
+          "factIds": [
+            "progressive-passes-771-p1",
+            "shot-summary-771-p1"
+          ],
+          "section": "weakness"
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-1:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 23' Messi segna su rigore.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        },
+        {
+          "text": "La Francia va sotto 1-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-1:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigore subito al 23', trasformato da Messi: 1-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        },
+        {
+          "text": "Il tiro valeva 0,78 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        },
+        {
+          "text": "Da qui la squadra è costretta a inseguire.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-1:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 23' Messi segna su rigore.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        },
+        {
+          "text": "L'Argentina va avanti 1-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-1:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigore di Messi al 23': 1-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        },
+        {
+          "text": "Il tiro valeva 0,78 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-1"
+          ]
+        },
+        {
+          "text": "Sbloccare presto la gara mette la squadra nella condizione migliore per gestirla.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-2:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 36' segna Di María.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        },
+        {
+          "text": "La Francia va sotto 2-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-2:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Gol subito su azione al 36': 2-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        },
+        {
+          "text": "Il tiro di Di María valeva 0,3 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        },
+        {
+          "text": "Nel primo tempo la Francia non ha mai tirato.",
+          "kind": "fact",
+          "factIds": [
+            "shot-summary-771-p1"
+          ]
+        },
+        {
+          "text": "Il lato sinistro argentino è il problema da risolvere.",
+          "kind": "interpretation",
+          "factIds": [
+            "starting-lineup-1",
+            "goal-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-2:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 36' Di María segna su azione.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        },
+        {
+          "text": "L'Argentina raddoppia: 2-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        },
+        {
+          "text": "Di María era partito come ala sinistra.",
+          "kind": "fact",
+          "factIds": [
+            "starting-lineup-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-2:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Gol su azione di Di María al 36': 2-0.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        },
+        {
+          "text": "Il tiro valeva 0,3 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-2"
+          ]
+        },
+        {
+          "text": "Di María nel 4-3-3 iniziale occupa la fascia sinistra.",
+          "kind": "fact",
+          "factIds": [
+            "starting-lineup-1"
+          ]
+        },
+        {
+          "text": "La sua posizione larga a sinistra è una chiave del primo tempo.",
+          "kind": "interpretation",
+          "factIds": [
+            "starting-lineup-1",
+            "goal-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:substitution-1:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Prima dell'intervallo la Francia fa un doppio cambio.",
+          "kind": "fact",
+          "factIds": [
+            "substitution-1",
+            "substitution-2"
+          ]
+        },
+        {
+          "text": "Escono Dembélé e Giroud, entrano Kolo Muani e Thuram.",
+          "kind": "fact",
+          "factIds": [
+            "substitution-1",
+            "substitution-2"
+          ]
+        },
+        {
+          "text": "È un segnale chiaro: il piano iniziale non sta funzionando.",
+          "kind": "interpretation",
+          "factIds": [
+            "substitution-1",
+            "substitution-2",
+            "goal-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:substitution-1:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 41' Kolo Muani prende il posto di Dembélé.",
+          "kind": "fact",
+          "factIds": [
+            "substitution-1"
+          ]
+        },
+        {
+          "text": "Al 42' Thuram rileva Giroud.",
+          "kind": "fact",
+          "factIds": [
+            "substitution-2"
+          ]
+        },
+        {
+          "text": "Il modulo resta 4-2-3-1: Kolo Muani a destra, Thuram a sinistra, Mbappé centravanti.",
+          "kind": "fact",
+          "factIds": [
+            "tactical-shift-1"
+          ]
+        },
+        {
+          "text": "Spostare Mbappé al centro cerca più profondità in attacco.",
+          "kind": "interpretation",
+          "factIds": [
+            "tactical-shift-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:substitution-1:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "La Francia fa un doppio cambio in attacco prima dell'intervallo.",
+          "kind": "fact",
+          "factIds": [
+            "substitution-1",
+            "substitution-2"
+          ]
+        },
+        {
+          "text": "Entrano Kolo Muani e Thuram.",
+          "kind": "fact",
+          "factIds": [
+            "substitution-1",
+            "substitution-2"
+          ]
+        },
+        {
+          "text": "Per l'Argentina è il segno che l'avversario è in difficoltà.",
+          "kind": "interpretation",
+          "factIds": [
+            "substitution-1",
+            "substitution-2",
+            "goal-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:substitution-1:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Doppio cambio francese: al 41' dentro Kolo Muani, al 42' dentro Thuram.",
+          "kind": "fact",
+          "factIds": [
+            "substitution-1",
+            "substitution-2"
+          ]
+        },
+        {
+          "text": "Ora Mbappé gioca centravanti, Kolo Muani a destra e Thuram a sinistra.",
+          "kind": "fact",
+          "factIds": [
+            "tactical-shift-1"
+          ]
+        },
+        {
+          "text": "La difesa argentina deve adattarsi a Mbappé in zona centrale.",
+          "kind": "interpretation",
+          "factIds": [
+            "tactical-shift-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-3:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "All'80' Mbappé segna su rigore.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        },
+        {
+          "text": "La Francia accorcia: 2-1.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-3:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigore di Mbappé all'80': 2-1.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        },
+        {
+          "text": "Il tiro valeva 0,78 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        },
+        {
+          "text": "Il gol riapre una partita che sembrava chiusa.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-3",
+            "goal-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-3:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "All'80' Mbappé segna su rigore.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        },
+        {
+          "text": "L'Argentina resta avanti, ma solo 2-1.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-3:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigore subito all'80': 2-1.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        },
+        {
+          "text": "Il tiro di Mbappé valeva 0,78 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-3"
+          ]
+        },
+        {
+          "text": "Il margine di sicurezza si riduce al minimo.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-4:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "All'81' Mbappé segna ancora, questa volta su azione.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        },
+        {
+          "text": "La Francia pareggia: 2-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-4:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Gol su azione di Mbappé all'81': 2-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        },
+        {
+          "text": "Il tiro valeva 0,1 xG, un'occasione difficile.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        },
+        {
+          "text": "La qualità dell'esecuzione vale più della posizione di tiro.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-4:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "All'81' Mbappé segna il pareggio.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        },
+        {
+          "text": "L'Argentina si ritrova sul 2-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-4:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Gol subito su azione all'81': 2-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        },
+        {
+          "text": "Il tiro di Mbappé valeva solo 0,1 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-4"
+          ]
+        },
+        {
+          "text": "Subito dopo un rigore serve ricompattarsi, e qui non succede.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-3",
+            "goal-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-5:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 108' segna Messi.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        },
+        {
+          "text": "La Francia è di nuovo sotto, 3-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-5:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Gol subito su azione al 108': 3-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        },
+        {
+          "text": "Il tiro di Messi valeva 0,49 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        },
+        {
+          "text": "La squadra deve di nuovo alzare il baricentro.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-5:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Nei supplementari Messi segna su azione, al 108'.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        },
+        {
+          "text": "L'Argentina torna avanti: 3-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-5:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Gol su azione di Messi al 108': 3-2.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        },
+        {
+          "text": "Il tiro valeva 0,49 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-5"
+          ]
+        },
+        {
+          "text": "È un'occasione di buona qualità, costruita quando contava.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-6:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 118' Mbappé segna su rigore.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        },
+        {
+          "text": "La Francia pareggia: 3-3.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-6:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigore di Mbappé al 118': 3-3.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        },
+        {
+          "text": "Il tiro valeva 0,78 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        },
+        {
+          "text": "Il pareggio porta la finale ai rigori.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-6",
+            "shootout-kick-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-6:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Al 118' Mbappé segna su rigore.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        },
+        {
+          "text": "L'Argentina viene ripresa: 3-3.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:goal-6:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigore subito al 118': 3-3.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        },
+        {
+          "text": "Il tiro di Mbappé valeva 0,78 xG.",
+          "kind": "fact",
+          "factIds": [
+            "goal-6"
+          ]
+        },
+        {
+          "text": "Il vantaggio sfuma a pochissimo dalla fine.",
+          "kind": "interpretation",
+          "factIds": [
+            "goal-6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:shootout:771:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "La Francia perde ai rigori, 4-2.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-8"
+          ]
+        },
+        {
+          "text": "Segnano Mbappé e Kolo Muani.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-1",
+            "shootout-kick-7"
+          ]
+        },
+        {
+          "text": "Coman si fa parare il tiro, Tchouaméni calcia fuori.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-3",
+            "shootout-kick-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:shootout:771:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigori finali: 4-2 per l'Argentina.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-8"
+          ]
+        },
+        {
+          "text": "Segnano Mbappé e Kolo Muani.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-1",
+            "shootout-kick-7"
+          ]
+        },
+        {
+          "text": "Coman si fa parare il tiro, Tchouaméni calcia fuori.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-3",
+            "shootout-kick-5"
+          ]
+        },
+        {
+          "text": "Gli errori al secondo e al terzo tiro pesano in modo decisivo.",
+          "kind": "interpretation",
+          "factIds": [
+            "shootout-kick-3",
+            "shootout-kick-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:shootout:779:fan",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "L'Argentina vince ai rigori, 4-2.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-8"
+          ]
+        },
+        {
+          "text": "Segnano Messi, Dybala, Paredes e Montiel.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-2",
+            "shootout-kick-4",
+            "shootout-kick-6",
+            "shootout-kick-8"
+          ]
+        },
+        {
+          "text": "Coman si fa parare il tiro, Tchouaméni calcia fuori.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-3",
+            "shootout-kick-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moment:shootout:779:coach",
+      "source": "ai",
+      "reviewed": false,
+      "statements": [
+        {
+          "text": "Rigori finali: 4-2 per l'Argentina.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-8"
+          ]
+        },
+        {
+          "text": "Segnano Messi, Dybala, Paredes e Montiel.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-2",
+            "shootout-kick-4",
+            "shootout-kick-6",
+            "shootout-kick-8"
+          ]
+        },
+        {
+          "text": "Coman si fa parare il tiro, Tchouaméni calcia fuori.",
+          "kind": "fact",
+          "factIds": [
+            "shootout-kick-3",
+            "shootout-kick-5"
+          ]
+        },
+        {
+          "text": "Segnare tutti i tiri toglie ogni margine all'avversario.",
+          "kind": "interpretation",
+          "factIds": [
+            "shootout-kick-2",
+            "shootout-kick-4",
+            "shootout-kick-6",
+            "shootout-kick-8"
+          ]
+        }
+      ]
+    }
+  ]
+}
