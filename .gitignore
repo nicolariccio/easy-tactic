@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+# StatsBomb data and anything derived from it: see DATA_LICENSE_NOTES.md
+data/raw/
+data/facts/
