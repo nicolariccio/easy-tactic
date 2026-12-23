@@ -21,6 +21,11 @@ Prima di pubblicare l'app va chiesto a StatsBomb.
 
 Fino alla risposta, `data/raw/` e `data/facts/` non vengono committati (il repository è pubblico).
 
+## Invio a un servizio di AI
+
+`npm run data:explain` invia all'API di Anthropic fatti derivati (nomi, minuti, conteggi), non i file originali.
+La clausola 1.2.1 vieta di fornire i dati a terzi: anche questo punto va chiesto a StatsBomb.
+
 ## Obblighi
 
 - Indicare **StatsBomb** come fonte in ogni analisi pubblicata.

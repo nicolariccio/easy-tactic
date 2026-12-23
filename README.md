@@ -4,7 +4,7 @@ App che spiega le tattiche di partite di calcio realmente giocate.
 
 Dati: **StatsBomb Open Data**. Leggi [DATA_LICENSE_NOTES.md](DATA_LICENSE_NOTES.md) prima di usarli.
 
-## Stato: fase 3 (app, con testi provvisori)
+## Stato: fase 4 (spiegazioni e revisione)
 
 ```bash
 npm install
@@ -34,4 +34,23 @@ npm run typecheck
 
 - Momenti: tutti i gol e i rigori finali; i posti liberi (massimo 8) vanno ai cambi con più giocatori, poi ai primi in ordine di tempo.
 - Le variazioni nette nell'andamento della gara non sono ancora rilevate.
-- I testi attuali sono composti da `scripts/lib/analysis.ts` e hanno `reviewed: false`.
+- Senza testi generati, l'app mostra le frasi composte da `scripts/lib/analysis.ts`.
+
+## Testi
+
+```bash
+cp .env.example .env                 # ANTHROPIC_API_KEY e ANTHROPIC_MODEL
+npm run data:explain -- --dry-run    # mostra cosa verrebbe inviato, senza chiamare l'API
+npm run data:explain                 # genera i blocchi non ancora approvati
+npm run data:review                  # una persona approva blocco per blocco
+npm run data:validate
+npm run build                        # in dist/ entrano solo i blocchi approvati
+```
+
+`data/texts/<id>.json` contiene bozze e testi approvati, e va committato per non perdere la revisione.
+Si può correggere un testo a mano in quel file: il validatore lo ricontrolla.
+
+Il validatore controlla ID, minuti, punteggi, numeri, moduli, nomi e intenzioni marcate come dato.
+**Non controlla il senso della frase** (per esempio sinistra al posto di destra): serve la revisione.
+
+`data:explain` invia ad Anthropic fatti derivati dai dati StatsBomb: vedi DATA_LICENSE_NOTES.md.

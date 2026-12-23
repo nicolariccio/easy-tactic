@@ -8,12 +8,15 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && tsx scripts/publish.ts",
     "preview": "vite preview",
     "data:fetch": "tsx scripts/fetch.ts",
     "data:facts": "tsx scripts/facts.ts",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "data:explain": "tsx scripts/explain.ts",
+    "data:review": "tsx scripts/review.ts",
+    "data:validate": "tsx scripts/validate.ts"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -21,6 +24,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",

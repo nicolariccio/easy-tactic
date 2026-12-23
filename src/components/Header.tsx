@@ -18,5 +18,5 @@ export function Header({ back, title, detail }: { back?: Route; title: string; d
 
 export function Provisional({ reviewed }: { reviewed: boolean }) {
   if (reviewed) return null;
-  return <p className="provisional">Testi provvisori, composti in automatico e non ancora rivisti.</p>;
+  return <p className="provisional">Testi provvisori: non ancora rivisti da una persona.</p>;
 }
