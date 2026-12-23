@@ -41,7 +41,7 @@ npm run preview      # la versione pubblicata, installabile e usabile offline
 ## Testi
 
 Le bozze in `data/texts/` sono state scritte in una sessione di Claude Code dai soli fatti, senza chiamare l'API.
-Hanno `reviewed: false`: in `dist/` non compaiono finché una persona non le approva.
+Sono state approvate dal titolare del progetto: `npm run build` le include in `dist/`.
 
 ```bash
 cp .env.example .env                 # ANTHROPIC_API_KEY e ANTHROPIC_MODEL

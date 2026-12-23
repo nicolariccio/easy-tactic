@@ -4,7 +4,7 @@
     {
       "id": "plan:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Parte con il 4-3-3, con Messi a destra e Di María a sinistra.",
@@ -59,7 +59,7 @@
     {
       "id": "plan:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "4-3-3 iniziale: Enzo Fernandez davanti alla difesa, De Paul e MacAllister mezzali.",
@@ -133,7 +133,7 @@
     {
       "id": "plan:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Parte con il 4-2-3-1, con Giroud centravanti e Mbappé a sinistra.",
@@ -189,7 +189,7 @@
     {
       "id": "plan:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "4-2-3-1 iniziale: Tchouaméni e Rabiot in mediana, Griezmann trequartista.",
@@ -263,7 +263,7 @@
     {
       "id": "moment:goal-1:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 23' Messi segna su rigore.",
@@ -284,7 +284,7 @@
     {
       "id": "moment:goal-1:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigore subito al 23', trasformato da Messi: 1-0.",
@@ -312,7 +312,7 @@
     {
       "id": "moment:goal-1:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 23' Messi segna su rigore.",
@@ -333,7 +333,7 @@
     {
       "id": "moment:goal-1:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigore di Messi al 23': 1-0.",
@@ -361,7 +361,7 @@
     {
       "id": "moment:goal-2:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 36' segna Di María.",
@@ -382,7 +382,7 @@
     {
       "id": "moment:goal-2:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Gol subito su azione al 36': 2-0.",
@@ -418,7 +418,7 @@
     {
       "id": "moment:goal-2:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 36' Di María segna su azione.",
@@ -446,7 +446,7 @@
     {
       "id": "moment:goal-2:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Gol su azione di Di María al 36': 2-0.",
@@ -482,7 +482,7 @@
     {
       "id": "moment:substitution-1:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Prima dell'intervallo la Francia fa un doppio cambio.",
@@ -514,7 +514,7 @@
     {
       "id": "moment:substitution-1:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 41' Kolo Muani prende il posto di Dembélé.",
@@ -549,7 +549,7 @@
     {
       "id": "moment:substitution-1:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "La Francia fa un doppio cambio in attacco prima dell'intervallo.",
@@ -581,7 +581,7 @@
     {
       "id": "moment:substitution-1:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Doppio cambio francese: al 41' dentro Kolo Muani, al 42' dentro Thuram.",
@@ -610,7 +610,7 @@
     {
       "id": "moment:goal-3:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "All'80' Mbappé segna su rigore.",
@@ -631,7 +631,7 @@
     {
       "id": "moment:goal-3:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigore di Mbappé all'80': 2-1.",
@@ -660,7 +660,7 @@
     {
       "id": "moment:goal-3:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "All'80' Mbappé segna su rigore.",
@@ -681,7 +681,7 @@
     {
       "id": "moment:goal-3:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigore subito all'80': 2-1.",
@@ -709,7 +709,7 @@
     {
       "id": "moment:goal-4:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "All'81' Mbappé segna ancora, questa volta su azione.",
@@ -730,7 +730,7 @@
     {
       "id": "moment:goal-4:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Gol su azione di Mbappé all'81': 2-2.",
@@ -758,7 +758,7 @@
     {
       "id": "moment:goal-4:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "All'81' Mbappé segna il pareggio.",
@@ -779,7 +779,7 @@
     {
       "id": "moment:goal-4:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Gol subito su azione all'81': 2-2.",
@@ -808,7 +808,7 @@
     {
       "id": "moment:goal-5:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 108' segna Messi.",
@@ -829,7 +829,7 @@
     {
       "id": "moment:goal-5:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Gol subito su azione al 108': 3-2.",
@@ -857,7 +857,7 @@
     {
       "id": "moment:goal-5:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Nei supplementari Messi segna su azione, al 108'.",
@@ -878,7 +878,7 @@
     {
       "id": "moment:goal-5:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Gol su azione di Messi al 108': 3-2.",
@@ -906,7 +906,7 @@
     {
       "id": "moment:goal-6:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 118' Mbappé segna su rigore.",
@@ -927,7 +927,7 @@
     {
       "id": "moment:goal-6:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigore di Mbappé al 118': 3-3.",
@@ -956,7 +956,7 @@
     {
       "id": "moment:goal-6:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Al 118' Mbappé segna su rigore.",
@@ -977,7 +977,7 @@
     {
       "id": "moment:goal-6:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigore subito al 118': 3-3.",
@@ -1005,7 +1005,7 @@
     {
       "id": "moment:shootout:771:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "La Francia perde ai rigori, 4-2.",
@@ -1035,7 +1035,7 @@
     {
       "id": "moment:shootout:771:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigori finali: 4-2 per l'Argentina.",
@@ -1073,7 +1073,7 @@
     {
       "id": "moment:shootout:779:fan",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "L'Argentina vince ai rigori, 4-2.",
@@ -1105,7 +1105,7 @@
     {
       "id": "moment:shootout:779:coach",
       "source": "ai",
-      "reviewed": false,
+      "reviewed": true,
       "statements": [
         {
           "text": "Rigori finali: 4-2 per l'Argentina.",
