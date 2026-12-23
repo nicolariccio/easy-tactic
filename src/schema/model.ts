@@ -49,29 +49,62 @@ export const Frame = z.strictObject({
   visibleArea: z.array(Position).optional(),
 });
 
-export const GoalSequence = z.strictObject({
-  factId: z.string(),
-  clock: z.string(),
-  teamId: z.number(),
-  scorerId: z.number(),
-  score: z.strictObject({ home: z.number(), away: z.number() }),
-  frames: z.array(Frame).min(2),
+export const Level = z.enum(["fan", "coach"]);
+export const Section = z.enum(["formation", "possession", "defence", "zones", "weakness"]);
+
+export const Statement = z.strictObject({
+  text: z.string().min(1),
+  kind: z.enum(["fact", "interpretation"]),
+  factIds: z.array(z.string()).min(1),
+  /** Part of the game plan the sentence belongs to. */
+  section: Section.optional(),
 });
 
-export const Board = z.strictObject({
+const ByLevel = z.strictObject({ fan: z.array(Statement), coach: z.array(Statement) });
+
+export const TeamAnalysis = z.strictObject({
+  teamId: z.number(),
+  startingFormation: z.string(),
+  gamePlan: ByLevel,
+});
+
+export const KeyMoment = z.strictObject({
+  id: z.string(),
+  kind: z.enum(["goal", "changes", "shootout"]),
+  period: z.number(),
+  minute: z.number(),
+  clock: z.string(),
+  teamId: z.number().optional(),
+  title: z.string(),
+  score: z.strictObject({ home: z.number(), away: z.number() }),
+  /** Key: teamId of the point of view. */
+  explanations: z.record(z.string(), ByLevel),
+  /** Empty when there is no action to animate. */
+  frames: z.array(Frame),
+});
+
+export const MatchAnalysis = z.strictObject({
   matchId: z.number(),
   competition: z.string(),
   date: z.string(),
   homeTeam: Team,
   awayTeam: Team,
   players: z.array(z.strictObject({ id: z.number(), name: z.string(), number: z.number() })),
-  goals: z.array(GoalSequence),
+  teams: z.array(TeamAnalysis).length(2),
+  moments: z.array(KeyMoment).min(1).max(8),
+  facts: z.array(Fact),
+  reviewed: z.boolean(),
 });
 
 export const MatchIndex = z.array(
-  Board.pick({ matchId: true, competition: true, date: true, homeTeam: true, awayTeam: true }),
+  MatchAnalysis.pick({ matchId: true, competition: true, date: true, homeTeam: true, awayTeam: true }),
 );
 
 export type Frame = z.infer<typeof Frame>;
-export type GoalSequence = z.infer<typeof GoalSequence>;
-export type Board = z.infer<typeof Board>;
+export type Level = z.infer<typeof Level>;
+export type Section = z.infer<typeof Section>;
+export type Statement = z.infer<typeof Statement>;
+export type TeamAnalysis = z.infer<typeof TeamAnalysis>;
+export type KeyMoment = z.infer<typeof KeyMoment>;
+export type MatchAnalysis = z.infer<typeof MatchAnalysis>;
+export type MatchIndex = z.infer<typeof MatchIndex>;

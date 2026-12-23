@@ -1,9 +1,9 @@
-// Builds the animation key frames of the goals scored from open play or set
-// pieces (penalties have no build-up). Only recorded positions are stored:
-// anything between two key frames is estimated by the app.
+// Builds the animation key frames of a goal. A penalty has no build-up, so only
+// the kick is shown. Only recorded positions are stored: anything between two
+// key frames is estimated by the app.
 import { toMatchView } from "../../src/pitch/coordinates";
-import type { Board, Frame, GoalSequence, MatchFacts } from "../../src/schema/model";
-import type { Event, Lineups, ThreeSixty } from "../../src/schema/raw";
+import type { Frame, MatchFacts } from "../../src/schema/model";
+import type { Event, ThreeSixty } from "../../src/schema/raw";
 
 type Snapshot = ThreeSixty[number];
 
@@ -25,12 +25,7 @@ function toMs(timestamp: string): number {
   return Math.round((h! * 3600 + m! * 60 + s!) * 1000);
 }
 
-export function computeBoard(
-  facts: MatchFacts,
-  events: Event[],
-  lineups: Lineups,
-  threeSixty: ThreeSixty | null,
-): Board {
+export function sequenceBuilder(facts: MatchFacts, events: Event[], threeSixty: ThreeSixty | null) {
   const { homeTeam, awayTeam } = facts;
   const snapshots = new Map((threeSixty ?? []).map((s) => [s.event_uuid, s]));
   const view = (point: number[], teamId: number) => toMatchView(point, teamId === homeTeam.id);
@@ -97,9 +92,12 @@ export function computeBoard(
   function sequence(goalEventId: string): Frame[] {
     const shot = events.find((e) => e.id === goalEventId)!;
     if (!shot.shot?.end_location) throw new Error(`Goal ${goalEventId} has no shot end location`);
-    const chain = events
-      .filter((e) => e.period === shot.period && e.possession === shot.possession && e.index <= shot.index)
-      .sort((a, b) => a.index - b.index);
+    const chain =
+      shot.shot.type.name === "Penalty"
+        ? [shot]
+        : events
+            .filter((e) => e.period === shot.period && e.possession === shot.possession && e.index <= shot.index)
+            .sort((a, b) => a.index - b.index);
     const start = toMs(chain[0]!.timestamp);
 
     const instants = new Map<number, Event[]>();
@@ -133,27 +131,5 @@ export function computeBoard(
     return frames;
   }
 
-  const goals: GoalSequence[] = facts.facts
-    .filter((f) => f.type === "goal" && !f.values.ownGoal && f.values.shotType !== "Penalty")
-    .map((f) => ({
-      factId: f.id,
-      clock: String(f.values.clock),
-      teamId: f.teamId,
-      scorerId: f.playerIds[0]!,
-      score: { home: Number(f.values.scoreHome), away: Number(f.values.scoreAway) },
-      frames: sequence(f.sourceEventIds[0]!),
-    }));
-
-  const players = lineups.flatMap((t) =>
-    t.lineup.map((p) => ({ id: p.player_id, name: p.player_nickname ?? p.player_name, number: p.jersey_number })),
-  );
-  return {
-    matchId: facts.matchId,
-    competition: facts.competition,
-    date: facts.date,
-    homeTeam,
-    awayTeam,
-    players,
-    goals,
-  };
+  return sequence;
 }

@@ -1,10 +1,12 @@
-import type { Board, Frame } from "../schema/model";
+import type { Frame, MatchAnalysis } from "../schema/model";
 import { PITCH, toScreen } from "./coordinates";
 
 interface Props {
   frame: Frame;
-  board: Board;
+  match: MatchAnalysis;
   label: string;
+  /** Point of view of the away team: it attacks upwards. */
+  flip: boolean;
 }
 
 /** Home team: circles. Away team: squares. Estimated positions: dashed, hollow. */
@@ -48,14 +50,14 @@ function Markings() {
   );
 }
 
-export function Pitch({ frame, board, label }: Props) {
-  const ball = toScreen(frame.ball);
+export function Pitch({ frame, match, label, flip }: Props) {
+  const ball = toScreen(frame.ball, flip);
   // At a player's feet the ball is drawn beside the token, to keep the number readable.
   const onPlayer = frame.players.some((p) => Math.hypot(p.x - frame.ball.x, p.y - frame.ball.y) < 2);
   const offset = onPlayer ? 2.4 : 0;
   const area = frame.visibleArea
     ?.map((p) => {
-      const s = toScreen(p);
+      const s = toScreen(p, flip);
       return `${s.x},${s.y}`;
     })
     .join(" ");
@@ -76,12 +78,12 @@ export function Pitch({ frame, board, label }: Props) {
       {area && <polygon className="visible-area" points={area} clipPath="url(#field)" />}
       <Markings />
       {players.map((p) => {
-        const s = toScreen(p);
-        const info = board.players.find((x) => x.id === p.playerId);
+        const s = toScreen(p, flip);
+        const info = match.players.find((x) => x.id === p.playerId);
         return (
           <g key={p.key} transform={`translate(${s.x} ${s.y})`}>
             <Token
-              home={p.teamId === board.homeTeam.id}
+              home={p.teamId === match.homeTeam.id}
               estimated={p.estimated}
               identified={p.playerId !== undefined}
               active={rank(p) === 2}

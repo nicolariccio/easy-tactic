@@ -22,11 +22,12 @@ export function toMatchView([x, y]: readonly number[], isHomeTeam: boolean): Poi
 }
 
 /**
- * Match view -> vertical pitch on screen (80 wide, 120 tall): the home team
- * attacks upwards and keeps its left side on the left of the screen.
+ * Match view -> vertical pitch on screen (80 wide, 120 tall). The home team
+ * attacks upwards; with `flip` the away team does. Either way the team going up
+ * keeps its left side on the left of the screen.
  */
-export function toScreen({ x, y }: Point): Point {
-  return { x: y, y: PITCH.length - x };
+export function toScreen({ x, y }: Point, flip = false): Point {
+  return flip ? { x: PITCH.width - y, y: x } : { x: y, y: PITCH.length - x };
 }
 
 export type Third = "defensive" | "middle" | "attacking";

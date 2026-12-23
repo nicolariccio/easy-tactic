@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { Pitch } from "../pitch/Pitch";
 import { nextKeyTime, sample } from "../pitch/animate";
-import type { Board, GoalSequence } from "../schema/model";
+import type { Frame, MatchAnalysis } from "../schema/model";
+import { Tag } from "./Statements";
 
 const ACTIONS: Record<string, string> = {
   Pass: "Passaggio",
@@ -22,11 +23,16 @@ const ACTIONS: Record<string, string> = {
 
 const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+interface Props {
+  match: MatchAnalysis;
+  frames: Frame[];
+  flip: boolean;
+}
+
 /** Play, pause and step over one sequence. Remounted when the sequence changes. */
-export function Player({ board, goal }: { board: Board; goal: GoalSequence }) {
+export function Player({ match, frames, flip }: Props) {
   const [time, setTime] = useState(0);
   const [playing, setPlaying] = useState(false);
-  const { frames } = goal;
   const end = frames.at(-1)!.timeMs;
 
   useEffect(() => {
@@ -52,14 +58,14 @@ export function Player({ board, goal }: { board: Board; goal: GoalSequence }) {
 
   const frame = sample(frames, time);
   const step = frames.filter((f) => f.timeMs <= time).length;
-  const player = board.players.find((p) => p.id === frame.action.playerId)?.name;
+  const player = match.players.find((p) => p.id === frame.action.playerId)?.name;
   const caption = [ACTIONS[frame.action.type] ?? frame.action.type, player].filter(Boolean).join(" · ");
 
   return (
     <>
-      <Pitch frame={frame} board={board} label={`Campo. ${caption}`} />
+      <Pitch frame={frame} match={match} flip={flip} label={`Campo. ${caption}`} />
       <p className="caption" aria-live={playing ? "off" : "polite"}>
-        <span className="tag">Dato</span> {caption}
+        <Tag kind="fact" /> {caption}
         {!frame.visibleArea && <small> Nessun dato 360 in questo istante.</small>}
       </p>
       <div className="controls">

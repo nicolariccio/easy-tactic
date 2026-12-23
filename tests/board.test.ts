@@ -1,9 +1,10 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { nextKeyTime, sample } from "../src/pitch/animate";
 import { toMatchView, toScreen } from "../src/pitch/coordinates";
-import { Board, type Frame } from "../src/schema/model";
+import { MatchAnalysis, type Frame } from "../src/schema/model";
+import { buildAnalysis } from "../scripts/lib/analysis";
 import { computeFacts } from "../scripts/lib/facts";
-import { computeBoard, matchesEvent } from "../scripts/lib/frames";
+import { matchesEvent } from "../scripts/lib/frames";
 import { loadRawMatch } from "../scripts/lib/raw";
 
 // Synthetic frames, not match data.
@@ -53,21 +54,25 @@ describe("screen view", () => {
 
 describe("goal animations of the 2022 final", () => {
   let raw: Awaited<ReturnType<typeof loadRawMatch>>;
-  let board: Board;
+  let match: MatchAnalysis;
+  const goals = () =>
+    match.moments.filter((m) => m.kind === "goal").map((m) => ({ ...m, teamId: m.teamId! }));
   beforeAll(async () => {
     raw = await loadRawMatch();
     const facts = computeFacts(raw.match, raw.events, raw.lineups);
-    board = Board.parse(computeBoard(facts, raw.events, raw.lineups, raw.threeSixty));
+    match = MatchAnalysis.parse(buildAnalysis(facts, raw.events, raw.lineups, raw.threeSixty));
   });
 
-  it("covers the three goals that were not penalties", () => {
-    expect(board.goals.map((g) => g.clock)).toEqual(["36'", "81'", "108'"]);
+  it("animates all six goals, penalties as a single kick", () => {
+    expect(goals().map((g) => [g.clock, g.frames.length === 2])).toEqual([
+      ["23'", true], ["36'", false], ["80'", true], ["81'", false], ["108'", false], ["118'", true],
+    ]);
   });
 
   it("ends in the right goal for both directions of attack", () => {
-    for (const goal of board.goals) {
+    for (const goal of goals()) {
       const ball = goal.frames.at(-1)!.ball;
-      expect(ball.x).toBe(goal.teamId === board.homeTeam.id ? 120 : 0);
+      expect(ball.x).toBe(goal.teamId === match.homeTeam.id ? 120 : 0);
       expect(ball.y).toBeGreaterThan(36);
       expect(ball.y).toBeLessThan(44);
       // The goalkeeper drawn in the last frame is next to that goal.
@@ -77,15 +82,15 @@ describe("goal animations of the 2022 final", () => {
   });
 
   it("stores only recorded positions, in increasing time", () => {
-    for (const goal of board.goals) {
+    for (const goal of goals()) {
       expect(goal.frames.flatMap((f) => f.players).every((p) => !p.estimated)).toBe(true);
       goal.frames.slice(1).forEach((f, i) => expect(f.timeMs).toBeGreaterThan(goal.frames[i]!.timeMs));
     }
   });
 
   it("never draws a team with more than 11 players", () => {
-    for (const frame of board.goals.flatMap((g) => g.frames)) {
-      for (const team of [board.homeTeam.id, board.awayTeam.id]) {
+    for (const frame of goals().flatMap((g) => g.frames)) {
+      for (const team of [match.homeTeam.id, match.awayTeam.id]) {
         expect(frame.players.filter((p) => p.teamId === team).length).toBeLessThanOrEqual(11);
       }
     }
