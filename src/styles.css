@@ -1,0 +1,53 @@
+:root {
+  --bg: #10151c;
+  --text: #eef2f6;
+  --muted: #9aa7b5;
+  --home: #6ec6ff;
+  --away: #ffb347;
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+}
+body { margin: 0; background: var(--bg); color: var(--text); }
+main { max-width: 480px; margin: 0 auto; padding: 8px 8px 24px; }
+h1 { font-size: 1.1rem; margin: 4px 0 8px; }
+p { margin: 8px 0; }
+nav { display: flex; gap: 6px; }
+nav button { flex: 1; font-size: 0.8rem; }
+button {
+  min-height: 44px;
+  border-radius: 8px;
+  border: 1px solid #3a4756;
+  background: #1b2430;
+  color: inherit;
+  font: inherit;
+  padding: 4px 10px;
+}
+button[aria-pressed="true"] { border-color: var(--text); border-width: 2px; }
+.score { font-weight: 600; }
+/* The height limit keeps pitch and controls on one phone screen. */
+.pitch { display: block; width: 100%; max-height: 62vh; }
+.grass { fill: #1f5c3a; }
+.visible-area { fill: #fff; opacity: 0.1; }
+.markings * { fill: none; stroke: #cfe3d6; stroke-width: 0.4; }
+.markings .spot { fill: #cfe3d6; }
+.token circle, .token rect { stroke: #0b1016; stroke-width: 0.5; }
+.token .active-ring { fill: none; stroke: #fff; stroke-width: 0.6; }
+.token.home circle:not(.active-ring) { fill: var(--home); }
+.token.away rect { fill: var(--away); }
+.token text { font-size: 2.8px; font-weight: 700; text-anchor: middle; fill: #0b1016; }
+.token.estimated circle:not(.active-ring), .token.estimated rect { fill-opacity: 0.15; stroke-dasharray: 1 0.7; }
+.token.estimated.home circle:not(.active-ring) { stroke: var(--home); }
+.token.estimated.away rect { stroke: var(--away); }
+.token.estimated text { fill: #fff; }
+.ball { fill: #fff; stroke: #000; stroke-width: 0.5; }
+.caption { min-height: 2.8em; }
+.caption small { display: block; color: var(--muted); }
+.tag { border: 1px solid var(--muted); border-radius: 4px; padding: 0 5px; font-size: 0.75rem; }
+.controls { display: flex; gap: 8px; align-items: center; }
+.controls button { flex: 1; }
+.step { color: var(--muted); font-variant-numeric: tabular-nums; }
+.legend { margin-top: 16px; font-size: 0.85rem; }
+.legend ul { list-style: none; padding: 0; margin: 8px 0; }
+.legend li { display: flex; gap: 8px; align-items: center; margin: 4px 0; }
+.legend svg { width: 18px; height: 18px; flex: none; }
+footer { color: var(--muted); font-size: 0.8rem; margin-top: 12px; }

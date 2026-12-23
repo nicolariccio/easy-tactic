@@ -38,6 +38,8 @@ export const Event = z.looseObject({
   timestamp: z.string(),
   type: Ref,
   team: Ref,
+  possession: z.number().optional(),
+  duration: z.number().optional(),
   player: Ref.optional(),
   location: Point.optional(),
   tactics: z
@@ -48,7 +50,15 @@ export const Event = z.looseObject({
     .optional(),
   substitution: z.looseObject({ replacement: Ref, outcome: Ref }).optional(),
   shot: z
-    .looseObject({ statsbomb_xg: z.number(), outcome: Ref, type: Ref })
+    .looseObject({
+      statsbomb_xg: z.number(),
+      outcome: Ref,
+      type: Ref,
+      end_location: Point.optional(),
+      freeze_frame: z
+        .array(z.looseObject({ location: Point, player: Ref, position: Ref, teammate: z.boolean() }))
+        .optional(),
+    })
     .optional(),
   pass: z
     .looseObject({ end_location: Point, outcome: Ref.optional(), type: Ref.optional() })
@@ -97,3 +107,4 @@ export const ThreeSixty = z.array(
 export type Match = z.infer<typeof Match>;
 export type Event = z.infer<typeof Event>;
 export type Lineups = z.infer<typeof Lineups>;
+export type ThreeSixty = z.infer<typeof ThreeSixty>;
